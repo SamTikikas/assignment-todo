@@ -1,0 +1,10 @@
+{
+  "name": "todoapp",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test:validator": "node tests/Validator.test.js",
+    "test:model": "node tests/TodoModel.test.js",
+    "test": "npm run test:validator && npm run test:model"
+  }
+}
